@@ -10,7 +10,7 @@ layout: essay
 title: "Jacky's Fathers Immigration story"
 
 # Your name and course (shown under the title)
-student: "Your Name"
+student: Jacky J Olivas
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
