@@ -9,7 +9,7 @@ layout: essay
 # Jacky's Fathers Immigration story
 title: "Jacky's Fathers Immigration story"
 
-# Your name and course (shown under the title)
+# Jacky J Olivas US Immigration History, Fall 2026"
 student: Jacky J Olivas
 course: "US Immigration History, Fall 2026"
 
