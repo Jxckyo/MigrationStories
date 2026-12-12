@@ -539,7 +539,24 @@ This section explores how your family member identifies, their community, and th
 
 ## Subheader 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+No Hay Mejor Herencia Que La Educación”
+1. Thesis Statement
+My father’s migration from Chihuahua, Mexico, to Albuquerque, New Mexico, around fourteen reflects the broader history of economic inequality, Mexican labor exploitation, and family migration in the United States. He initially migrated seeking financial stability, his American Dream evolved into providing his daughters with educational opportunities he never received. His story demonstrates how immigration is not simply an individual pursuit of opportunity but an intergenerational sacrifice shaped by historical inequalities.
+2. Three Key Concepts
+1. Push Pull Theory and Economic Inequality
+My father experienced limited employment and educational opportunities in Mexico, motivating his migration. Kang explains, “The 1952 reenactment of the 1929 Undesirable Aliens Act occurred against a backdrop of anti-Mexican racism and the widespread exploitation of Mexican labor that had existed in the United States for decades” (2). This contextualizes the unequal labor systems Mexican immigrants encountered.
+2. Family Separation and Sacrifice
+My father left his father and hometown behind as a teenager. Nazario writes, “So she has decided She will leave. She will go to the United States and make money and send it home” (1). Both stories demonstrate how economic necessity can separate families while motivating migration.
+3. Chain Migration and Intergenerational Mobility
+My father followed older siblings who had already migrated. Galang writes, “Victor and Nita Bustos were not blood relatives, but they came from Dad's town, so that made them as good as family” (31). This illustrates how community relationships facilitate migration. My father's sacrifices ultimately created educational mobility for his daughters.
+3. Oral History and Images
+Audio: My November 5, 2026, StoryCorps interview with Mario Alberto Olivas Castillo, emphasizing his childhood, migration, and educational aspirations.
+Excerpt: “No hay mejor herencia que la educación. No les puedo dejar mejor herencia que esa, porque esa herencia es de ellas propias y nadie se la puede quitar” (Olivas Castillo, 18).
+Image: Historical family photograph from Chihuahua, Mexico, showing my father's family and their rural environment before migration.
+4. Academic and Class Sources
+Galang, M. Evelina. “Talk to Me, Milagros.” Her Wild American Self,Coffee House Press, 1996, pp. 31–50.
+Kang, S. Deborah. “The Anti-Mexican Origins of the Criminalizationof Undocumented Entry under the McCarran-Walter Act of 1952.”Research paper, https://ssrn.com/abstract=4339698.
+Nazario, Sonia. “Enrique's Journey.” Los Angeles Times, 2002.Assigned course reading.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
