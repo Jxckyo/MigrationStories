@@ -17,7 +17,7 @@ course: "US Immigration History, Fall 2026"
 kicker: "Gómez Farías, Chihuahua, México → Albuquerque, New Mexico, USA
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "My family’s migration story is one of sacrifice, resilience, and hope in pursuit of education, health, and a better future for our family.."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
