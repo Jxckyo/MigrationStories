@@ -14,7 +14,7 @@ student: Jacky J Olivas
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
-kicker: "Place to Place"
+kicker: "Gómez Farías, Chihuahua, México → Albuquerque, New Mexico, USA
 
 # One sentence that appears on the home page card and under the title
 summary: "One sentence that tells readers what your family's migration story is about."
