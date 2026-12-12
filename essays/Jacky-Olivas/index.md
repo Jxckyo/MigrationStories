@@ -6,7 +6,7 @@
 # ============================================================
 layout: essay
 
-# Title of your project
+# Jacky's Fathers Immigration story
 title: "Jacky's Fathers Immigration story"
 
 # Your name and course (shown under the title)
